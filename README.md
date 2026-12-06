@@ -51,7 +51,7 @@ De getoonde indicatie is de inkomensgebonden leencapaciteit (LTI): toetsinkomen 
 
 ## Rendementscalculator
 
-Op `beleggen.html#rendement` laat één schuifregelaar de fictieve ontwikkeling van € 100.000 over nul tot dertig jaar zien. De rekenreeks bevat stijgende en dalende maanden; de jaarstanden volgen vooraf gekozen fictieve rendementen. De eindwaarde en het totaalrendement worden berekend uit hetzelfde pad als de grafiek. Er is geen aanvullende inleg. Kosten, belasting en inflatie zijn buiten beschouwing gelaten.
+Op `beleggen.html#rendement` kunt u de fictieve startinleg aanpassen en met de schuifregelaar een looptijd van nul tot dertig jaar kiezen. De standaardinleg is € 100.000. Elk bedrag volgt dezelfde fictieve rendementen. De rekenreeks bevat stijgende en dalende maanden; de jaarstanden volgen vooraf gekozen fictieve rendementen. De eindwaarde en het totaalrendement worden berekend uit hetzelfde pad als de grafiek. Er is geen aanvullende inleg. Kosten, belasting en inflatie zijn buiten beschouwing gelaten.
 
 ## Informatiepagina’s
 
