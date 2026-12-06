@@ -20,8 +20,43 @@
 
 .investment-funds h2 { margin-bottom: 12px; }
 .investment-fund-intro { max-width: 46rem; margin-bottom: 24px; }
-.investment-fund-note { max-width: 46rem; margin-top: 16px; }
+.investment-fund-note { max-width: 46rem; margin-top: 8px; }
 .investment-funds .text-link { font-size: 1rem; }
+
+.investment-funds .principle-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.fund-risk {
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.fund-risk-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.fund-risk-heading strong { color: var(--ink); }
+.fund-risk-heading span { font-variant-numeric: tabular-nums; }
+
+.fund-risk-stars {
+  margin-top: 4px;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+  line-height: 1.25;
+  letter-spacing: .12em;
+}
+
+.fund-risk-filled { color: #885511; }
+.fund-risk-low .fund-risk-filled { color: var(--green); }
+.fund-risk-key { max-width: 46rem; margin-top: 16px; }
 
 @media (min-width: 761px) {
   .investment-funds .landing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
