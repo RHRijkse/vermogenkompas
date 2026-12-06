@@ -11,6 +11,12 @@
 .criterion-card p{font-size:.92rem}
 .choices-provider-link{margin-top:22px}
 
+.fund-documents .text-link { margin-top: 12px; }
+
+@media (min-width: 761px) {
+  .fund-documents { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 .accountability {
   margin-top: 36px;
   padding: clamp(18px, 3vw, 32px);

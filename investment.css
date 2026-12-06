@@ -18,6 +18,15 @@
 .investment-explainer .principle-card p + p { margin-top: 10px; }
 .investment-explainer .text-link { margin-top: 13px; font-size: .9rem; }
 
+.investment-funds h2 { margin-bottom: 12px; }
+.investment-fund-intro { max-width: 46rem; margin-bottom: 24px; }
+.investment-fund-note { max-width: 46rem; margin-top: 16px; }
+.investment-funds .text-link { font-size: 1rem; }
+
+@media (min-width: 761px) {
+  .investment-funds .landing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 .investment-section h2 { margin-bottom: 10px; }
 
 .investment-example-note {
