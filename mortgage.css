@@ -257,48 +257,6 @@
   color: var(--muted);
 }
 
-.mortgage-analysis-table {
-  overflow-x: auto;
-  margin-top: 12px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-}
-
-.mortgage-analysis-table table {
-  width: 100%;
-  min-width: 44rem;
-  border-collapse: collapse;
-}
-
-.mortgage-analysis-table caption,
-.mortgage-analysis-table th,
-.mortgage-analysis-table td {
-  padding: 12px;
-  text-align: left;
-}
-
-.mortgage-analysis-table caption {
-  color: var(--muted);
-}
-
-.mortgage-analysis-table thead {
-  background: var(--pale);
-}
-
-.mortgage-analysis-table :is(th, td):not(:first-child) {
-  text-align: center;
-}
-
-.mortgage-analysis-table tbody tr + tr {
-  border-top: 1px solid var(--line);
-}
-
-.mortgage-analysis-scroll-hint {
-  display: none;
-  margin-top: 8px;
-  color: var(--muted);
-}
-
 .mortgage-analysis-details,
 .mortgage-analysis-choice {
   margin-top: 32px;
@@ -316,10 +274,4 @@
   color: var(--green);
   text-decoration: underline;
   text-underline-offset: 3px;
-}
-
-@media (max-width: 760px) {
-  .mortgage-analysis-scroll-hint {
-    display: block;
-  }
 }

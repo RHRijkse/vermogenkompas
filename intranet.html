@@ -1,6 +1,6 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#142e3c"><meta name="description" content="Selectiecriteria voor hypotheken en beleggen, met twee gewogen selectiematrices voor vermogensbeheerders."><title>Intranet | VermogenKompas</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23142e3c'/%3E%3Ccircle cx='24' cy='24' r='15' stroke='%23cfe2b6' fill='none' stroke-width='2'/%3E%3Cpath d='M31 17L27 27L17 31L21 21Z' fill='%23cfe2b6'/%3E%3C/svg%3E"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="navigation.css?v=2">
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#142e3c"><meta name="description" content="Selectiecriteria en gewogen scores voor hypotheekaanbieders, vermogensbeheerders en fondsaanbieders."><title>Intranet | VermogenKompas</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23142e3c'/%3E%3Ccircle cx='24' cy='24' r='15' stroke='%23cfe2b6' fill='none' stroke-width='2'/%3E%3Cpath d='M31 17L27 27L17 31L21 21Z' fill='%23cfe2b6'/%3E%3C/svg%3E"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="navigation.css?v=2">
 <link rel="stylesheet" href="experience.css?v=2">
-<script src="experience.js" defer></script><link rel="stylesheet" href="onze-keuzes.css?v=4"></head><body><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+<script src="experience.js" defer></script><link rel="stylesheet" href="onze-keuzes.css?v=5"></head><body><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
 <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16.2 7.8-2.8 5.6-5.6 2.8 2.8-5.6 5.6-2.8Z"/></symbol>
 <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
 <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
@@ -55,6 +55,31 @@
     </article>
   </div>
   <p class="choices-provider-link"><a class="text-link" href="hypotheekaanbieders.html#asr-voorwaarden">Bekijk de voorwaarden van de ASR Hypotheek<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+  <h3 class="matrix-caption" id="hypotheek-scores">Scores per aanbieder</h3>
+  <p class="matrix-note" id="hypotheek-scores-note">Per criterium loopt de schaal van 0 tot 10. De eindscore is het gewogen gemiddelde. Bij negatieve berichtgeving staat een hogere score voor een gunstigere beoordeling.</p>
+  <p class="matrix-scroll-hint">Scrol opzij om alle kolommen te zien.</p>
+  <div class="matrix-scroll" role="region" aria-labelledby="hypotheek-scores" tabindex="0">
+    <table class="selection-matrix" aria-labelledby="hypotheek-scores" aria-describedby="hypotheek-scores-note">
+      <thead>
+        <tr>
+          <th scope="col">Aanbieder</th>
+          <th scope="col">Maatschappelijke betrokkenheid</th>
+          <th scope="col">Klantcommunicatie</th>
+          <th scope="col">Duurzame producten</th>
+          <th scope="col">Negatieve berichtgeving</th>
+          <th scope="col">Eindscore op 10</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="matrix-weight"><th scope="row">Weging</th><td>20%</td><td>30%</td><td>30%</td><td>20%</td><td>100%</td></tr>
+        <tr><th scope="row">Vista Hypotheken</th><td>8</td><td>8</td><td>8</td><td>8</td><td><strong>8,0</strong></td></tr>
+        <tr><th scope="row">Allianz</th><td>9</td><td>7</td><td>8</td><td>8</td><td>7,9</td></tr>
+        <tr><th scope="row">LOT Hypotheken</th><td>7</td><td>7</td><td>8</td><td>8</td><td>7,5</td></tr>
+        <tr><th scope="row">MUNT Hypotheken</th><td>8</td><td>7</td><td>7</td><td>6</td><td>7,0</td></tr>
+        <tr><th scope="row">Hypotrust</th><td>5</td><td>7</td><td>7</td><td>7</td><td>6,6</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 <section class="choices-topic" id="beleggen" aria-labelledby="keuzes-beleggen">
   <div class="criteria-heading">

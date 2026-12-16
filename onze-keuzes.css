@@ -29,7 +29,7 @@
 .matrix-note { max-width: 72ch; }
 .matrix-method, .matrix-scroll-hint { font-size: .9rem; }
 .matrix-scroll-hint { display: none; margin-top: 12px; }
-.matrix-caption { margin: 22px 0 8px; font-size: 1.1rem; }
+.matrix-caption { margin: 22px 0 8px; font-size: 1.1rem; scroll-margin-top: 100px; }
 
 .matrix-scroll {
   overflow: auto;
