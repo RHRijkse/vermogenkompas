@@ -234,7 +234,39 @@
   margin-top: auto;
 }
 
-.page-actions #hypotheekanalyse { scroll-margin-top: 100px; }
+.mortgage-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+}
+
+.mortgage-intro-photo {
+  margin: 0;
+}
+
+.mortgage-intro-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.mortgage-research-link {
+  padding-block: 20px;
+}
+
+.mortgage-research-link .text-link {
+  min-height: 44px;
+  scroll-margin-top: 100px;
+}
+
+@media (max-width: 760px) {
+  .mortgage-intro {
+    grid-template-columns: 1fr;
+  }
+}
+
 .mortgage-analysis { margin-top: 36px; }
 .mortgage-analysis > h3 { margin-bottom: 12px; }
 
