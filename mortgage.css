@@ -118,7 +118,7 @@
 .mc-table th:first-child, .mc-table td:first-child, .mc-table caption { text-align: left; }
 .mc-table caption { padding: 12px 0; }
 .mortgage-section [hidden] { display: none !important; }
-.mortgage-section:target, .mortgage-terms:target { scroll-margin-top: 0; }
+.mortgage-section:target { scroll-margin-top: 0; }
 
 .mortgage-terms {
   padding-block: clamp(44px, 7vw, 86px);
@@ -215,5 +215,111 @@
   .mortgage-terms-highlights {
     grid-template-columns: 1fr;
     margin-bottom: 30px;
+  }
+}
+
+.mortgage-analysis-lead {
+  max-width: 760px;
+  margin-bottom: 24px;
+}
+
+.mortgage-provider-cards .principle-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mortgage-provider-cards .text-link {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.mortgage-analysis-criteria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 16px;
+  margin: 0 0 32px;
+}
+
+.mortgage-analysis-criteria > div {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.mortgage-analysis-criteria dt {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.mortgage-analysis-criteria dd {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.mortgage-analysis-table {
+  overflow-x: auto;
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.mortgage-analysis-table table {
+  width: 100%;
+  min-width: 44rem;
+  border-collapse: collapse;
+}
+
+.mortgage-analysis-table caption,
+.mortgage-analysis-table th,
+.mortgage-analysis-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+.mortgage-analysis-table caption {
+  color: var(--muted);
+}
+
+.mortgage-analysis-table thead {
+  background: var(--pale);
+}
+
+.mortgage-analysis-table :is(th, td):not(:first-child) {
+  text-align: center;
+}
+
+.mortgage-analysis-table tbody tr + tr {
+  border-top: 1px solid var(--line);
+}
+
+.mortgage-analysis-scroll-hint {
+  display: none;
+  margin-top: 8px;
+  color: var(--muted);
+}
+
+.mortgage-analysis-details,
+.mortgage-analysis-choice {
+  margin-top: 32px;
+}
+
+.mortgage-analysis-choice {
+  max-width: 760px;
+}
+
+.mortgage-analysis-choice p {
+  margin-top: 10px;
+}
+
+.mortgage-analysis :is(.mortgage-analysis-details, .mortgage-analysis-choice) a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .mortgage-analysis-scroll-hint {
+    display: block;
   }
 }
