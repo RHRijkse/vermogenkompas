@@ -116,9 +116,9 @@
 <div class="wrap">
 <div class="overview-heading"><h2 id="overview-title">Waarover wilt u praten?</h2></div>
 <div class="overview-grid">
-<a class="overview-card service-contact" href="#contact" data-topic="Woonadvies en hypotheek"><svg class="icon overview-icon" aria-hidden="true"><use href="#i-home"/></svg><div><h3>Wonen &amp; hypotheek</h3></div><span class="overview-link"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-<a class="overview-card service-contact" href="#contact" data-topic="Overwaarde en vermogen"><svg class="icon overview-icon" aria-hidden="true"><use href="#i-wallet"/></svg><div><h3>Overwaarde &amp; vermogen</h3></div><span class="overview-link"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-<a class="overview-card service-contact" href="#contact" data-topic="Beleggingsadvies"><svg class="icon overview-icon" aria-hidden="true"><use href="#i-chart"/></svg><div><h3>Beleggen voor later</h3></div><span class="overview-link"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+<a class="overview-card" href="hypotheekaanbieders.html"><svg class="icon overview-icon" aria-hidden="true"><use href="#i-home"/></svg><div><h3>Wonen &amp; hypotheek</h3></div><span class="overview-link"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+<a class="overview-card" href="hypotheek.html"><svg class="icon overview-icon" aria-hidden="true"><use href="#i-wallet"/></svg><div><h3>Hypotheek berekenen</h3></div><span class="overview-link"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+<a class="overview-card" href="beleggen.html"><svg class="icon overview-icon" aria-hidden="true"><use href="#i-chart"/></svg><div><h3>Beleggen voor later</h3></div><span class="overview-link"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
 </div>
 <p class="overview-risk">Beleggen brengt risico’s met zich mee. Uw beleggingen kunnen minder waard worden.</p>
 </div>
@@ -398,12 +398,6 @@
     var newSummary = resultText();
     if (!message || message === checkSummaryText) $('contact-message').value = newSummary;
     checkSummaryText = newSummary;
-  });
-  document.querySelectorAll('.service-contact').forEach(function (a) {
-    a.addEventListener('click',function () {
-      $('contact-form').hidden=false;$('contact-review').hidden=true;
-      $('contact-topic').value=a.dataset.topic;
-    });
   });
   var contactTopic = new URLSearchParams(window.location.search).get('onderwerp');
   if (contactTopic === 'hypotheek' || contactTopic === 'woonwensen') {
