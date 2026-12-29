@@ -165,13 +165,13 @@
   color: var(--green);
 }
 
-.mortgage-terms-highlights h3 {
+.mortgage-terms-highlights h4 {
   margin-bottom: 8px;
   font-size: 1.25rem;
 }
 
 .mortgage-terms-details, .mortgage-terms-sources { max-width: 850px; }
-.mortgage-terms-details h3, .mortgage-analysis-details h4 { margin-bottom: 16px; }
+.mortgage-terms-details h4 { margin-bottom: 16px; }
 .mortgage-terms-details details { border-bottom: 1px solid #c3d0c0; }
 .mortgage-terms-details details:first-of-type { border-top: 1px solid #c3d0c0; }
 
@@ -272,9 +272,13 @@
 
 .mortgage-analysis-criteria {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin: 0 0 32px;
+}
+
+@media (max-width: 760px) {
+  .mortgage-analysis-criteria { grid-template-columns: 1fr; }
 }
 
 .mortgage-analysis-criteria > div {
@@ -310,4 +314,21 @@
   color: var(--green);
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.mortgage-terms-heading {
+  margin-block: 36px 12px;
+  scroll-margin-top: 100px;
+}
+
+.mortgage-analysis-criteria > div[id] {
+  scroll-margin-top: 100px;
+}
+
+.mortgage-analysis .matrix-scroll + .matrix-caption {
+  margin-top: 28px;
+}
+
+.mortgage-analysis .selection-matrix th:first-child {
+  min-width: 9rem;
 }
